@@ -1,0 +1,369 @@
+{
+  "documentVersion": "2.1",
+  "date": "2026-12-04",
+  "sourceFile": "Claire_Student_Hub_V2_Development_Specs.zip",
+  "sourceSha256": "e4dab366d8e9bae68ebb1b65508ccea5aa67019a96c75a422262cba8f1c9790c",
+  "scope": "DOCUMENT_STATIC_VALIDATION_ONLY",
+  "appTests": "NOT_RUN",
+  "policyApproval": "PENDING",
+  "implementation": "NOT_STARTED",
+  "specDocumentCount": 11,
+  "definedAppTestCases": 89,
+  "checks": [
+    {
+      "check": "exactly_11_named_spec_documents",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "source_archive_preserved",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:README.md",
+      "status": "PASS",
+      "detail": 12
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:README.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:README.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/TEST_PLAN.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:TEST_PLAN.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:TEST_PLAN.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/PERMISSIONS.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:PERMISSIONS.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:PERMISSIONS.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/OPERATING_POLICY.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:OPERATING_POLICY.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:OPERATING_POLICY.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/DEVELOPMENT_RULES.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:DEVELOPMENT_RULES.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:DEVELOPMENT_RULES.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/API_SPEC.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:API_SPEC.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:API_SPEC.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/CHANGELOG.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:CHANGELOG.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:CHANGELOG.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/DATABASE_SCHEMA.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:DATABASE_SCHEMA.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:DATABASE_SCHEMA.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/UI_SPEC.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:UI_SPEC.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:UI_SPEC.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/PRD.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:PRD.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:PRD.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/PROGRESS.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:PROGRESS.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:PROGRESS.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative_links:docs/DESIGN_SYSTEM.md",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "utf8_and_no_drafting_artifacts:DESIGN_SYSTEM.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "code_fences_balanced:DESIGN_SYSTEM.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "all_7_fixed_policies",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "all_7_pending_decisions",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "kst_30_day_boundary",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "unified_api_envelope",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no_app_tests_claimed_passed",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no_implementation_or_deployment_claimed",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "test_ids_unique",
+      "status": "PASS",
+      "detail": 89
+    },
+    {
+      "check": "all_required_test_ids_defined",
+      "status": "PASS",
+      "detail": {
+        "AUTH": 8,
+        "SEC": 10,
+        "STD": 8,
+        "CLS": 8,
+        "OBS": 12,
+        "EVA": 10,
+        "DASH": 4,
+        "RPT": 12,
+        "SET": 5,
+        "MIG": 6,
+        "NFR": 6
+      }
+    },
+    {
+      "check": "prd_test_reference:SEC-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:RPT-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:SET-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:CLS-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:OBS-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:MIG-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:STD-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:DASH-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:AUTH-01",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "prd_test_reference:EVA-01",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3099,
+      "sha256": "2b9bbe2a148e069819b6b38b4557ac0e0af6bd96225192e43c745de5d082542f"
+    },
+    {
+      "path": "docs/PRD.md",
+      "bytes": 6991,
+      "sha256": "09e8c7ca6131ccec0db1d5a0298cab9c55a15aa732bf89fe40b15a0ac86b34be"
+    },
+    {
+      "path": "docs/OPERATING_POLICY.md",
+      "bytes": 10175,
+      "sha256": "9a836cd97f46185a0871c2e89cf62a090c47d6a63979918364e3715fdae85cf1"
+    },
+    {
+      "path": "docs/DATABASE_SCHEMA.md",
+      "bytes": 14871,
+      "sha256": "e02951e20a32c65c9af729e7b11be8622549960db44b6c28cabeef408225caf8"
+    },
+    {
+      "path": "docs/PERMISSIONS.md",
+      "bytes": 8328,
+      "sha256": "481c2d0619d6b9c498fafc822df0807b534b30bf998ebdbac2bf520fc2ad37f2"
+    },
+    {
+      "path": "docs/UI_SPEC.md",
+      "bytes": 12735,
+      "sha256": "07c877f3907a075088f024425560b6aa14cd57d79bc4580b36d184dccdb1344f"
+    },
+    {
+      "path": "docs/API_SPEC.md",
+      "bytes": 20129,
+      "sha256": "1d889255e6cbd58009c001f05930aa1f5dec3318325d81af3ea007ea8938410c"
+    },
+    {
+      "path": "docs/TEST_PLAN.md",
+      "bytes": 12971,
+      "sha256": "73df09be72a4a0ff2fd68f66305356542c5e2036e1d103e3217977bd83a66522"
+    },
+    {
+      "path": "docs/DESIGN_SYSTEM.md",
+      "bytes": 5420,
+      "sha256": "b3c91334ee895f9e6f82e4d54bcb49873c6109caa4c622957707926068efdd3a"
+    },
+    {
+      "path": "docs/DEVELOPMENT_RULES.md",
+      "bytes": 9195,
+      "sha256": "3c8360609d7a6f746cd2c9f4ea4e0f450ce2e2dead6f102339f41959f0aa760e"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "bytes": 4549,
+      "sha256": "4dc969d62c4f7a9047abe62d5f6a9baa1eebfb5353070be164acba4bbdb3d23f"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 5655,
+      "sha256": "6d964d225a861f0bc3ab2f062b143ae4a3d099cfbf352e1905833eb33852156d"
+    }
+  ],
+  "zipIntegrity": "VALIDATED_AFTER_BUILD"
+}
